@@ -7,7 +7,7 @@ Cette problématique permettra d'explorer comment l'origine sociale et géograph
 # Catalogue des informations 
 
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
-Pour les individus ou instances voir les exemples [que contient ce fichier](https://github.com/cristinaiiancu/artistes_americaines/blob/main/Artistes%20amécaines%20.xlsx).
+Pour les individus ou instances voir les exemples [que contient ce fichier](https://github.com/cristinaiiancu/artistes_americaines/tree/main).
 
 Dans ce fichier:
 * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
