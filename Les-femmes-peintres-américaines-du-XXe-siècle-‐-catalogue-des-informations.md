@@ -32,3 +32,6 @@ Dans ce fichier:
 * nom prénom
 * activié 
 * prix 
+
+## Relation entre objets
+* personne est membre de l'organisation
